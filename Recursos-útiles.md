@@ -45,7 +45,7 @@ C++ es prácticamente una extensión de C, incorporando mucha funcionalidad adic
 
 [Rust 🦀](https://www.rust-lang.org/es/) es un lenguaje moderno para programación de sistemas, diseñado con un fuerte enfoque en la escritura de código seguro, eficiente y mantenible. Fue creado principalmente para reemplazar lenguajes como C, incorporando funcionalidad que evita la clase más frecuente de errores en lenguajes como C, los errores de seguridad de memoria (como el que causó la explosión del Ariane 5), al mismo tiempo que incorpora funcionalidad de "alto nivel" que hace más cómodo programar.
 
-Si bien Rust requiere considerable aprendizaje inicial, tiene un ecosistema y comunidad extremadamente amigable, parte de la razón por la que ha ganado el primer lugar como el [lenguaje de programación más amado entre programadores](https://insights.stackoverflow.com/survey/2021#most-loved-dreaded-and-wanted-language-love-dread) 6 años seguidos. 
+Si bien Rust requiere considerable aprendizaje inicial, tiene un ecosistema y comunidad extremadamente amigables, parte de la razón por la que ha ganado el primer lugar como el [lenguaje de programación más amado entre programadores](https://insights.stackoverflow.com/survey/2021#most-loved-dreaded-and-wanted-language-love-dread) 6 años seguidos. 
 
 * [The Rust Programming Language](https://doc.rust-lang.org/book/#the-rust-programming-language) (🇺🇸): El libro de facto para aprender Rust, creado por la comunidad y actualizado continuamente con funcionalidad de las nuevas versiones del lenguaje.
 * [Rustlings](https://github.com/rust-lang/rustlings/) (🇺🇸): Una colección de pequeños ejercicios guiados para aprender a usar Rust.
