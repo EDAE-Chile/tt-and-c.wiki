@@ -37,7 +37,8 @@ C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengu
 * [Learn C](https://www.learn-c.org/) (🇺🇸): Una introducción rápida y amigable al lenguaje, basada en ejercicios online que muestran prácticas modernas.
 * [Awesome C](https://github.com/oz123/awesome-c) (🇺🇸): Una lista curada de recursos, librerías y cosas útiles para C.
 * [CS50 Lecture 1](https://www.youtube.com/watch?v=URrzmoIyqLw) (🇺🇸): Una clase de [CS50](https://cs50.harvard.edu/x/2022/), el curso introductorio de ciencias de la computación de Harvard, que introduce la programación en C.
-* [CS50 Lecture 2](https://youtu.be/v_luodP_mfE) (🇺🇸): La clase siguiente del mismo curso, que introduce funcionalidad más avanzada en C, incluyendo el manejo de memoria y el uso de herramientas para compilar código como `clang`. 
+* [CS50 Lecture 2](https://youtu.be/v_luodP_mfE) (🇺🇸): La clase siguiente del mismo curso, que introduce funcionalidad más avanzada en C, especialmente arreglos y el uso de herramientas para compilar código como `clang`. 
+* [CS50 Lecture 4](https://youtu.be/nvO1sq_b_zI) (🇺🇸): La última clase de C en el curso, que introduce el manejo de memoria manual mediante punteros usando las funciones `malloc` y `free`.
 * [Intro a C](https://github.com/DCCentral-de-Apuntes/intro-C) (🇨🇱): Un taller amigable de C creado para los cursos del Departamento de Ciencia de la Computación de la Escuela.
 
 ### ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
