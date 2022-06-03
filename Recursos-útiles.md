@@ -32,7 +32,7 @@ Por esta razón es que se han creado librerías como [Arduino](https://www.ardui
 
 Esta es una lista de recursos curada para aprender C, C++ y Rust, respectivamente. Hasta ahora hay pocos recursos en español o específicos a la programación embebida (salvo por Rust).
 
-Aunque el código actual usa C++ con Arduino, una buena opción es primero aprender C y luego aprender la funcionalidad adicional que C++ agrega. Igualmente, si bien no empleamos Rust 🦀 todavía, es una buena opción que podemos considerar a futuro, dado que suele ser más amigable que C y C++.
+Aunque el código actual usa C++ con Arduino, una buena opción es primero aprender C y luego aprender la funcionalidad adicional que C++ agrega. Igualmente, si bien no empleamos Rust 🦀 todavía, es una buena opción que podemos considerar a futuro, dado que suele ser más amigable que C y C++. De todas formas, es una buena idea entender la diferencia entre los tres lenguajes y que caracteriza a cada uno.
 
 ### ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
