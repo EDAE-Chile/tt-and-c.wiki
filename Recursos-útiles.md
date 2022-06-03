@@ -29,7 +29,11 @@ Por lo general, aprender cualquiera de estos lenguajes (C, C++, Rust, etc.) no b
 Por esta razón es que se han creado librerías como [Arduino](https://www.arduino.cc/) en el caso de C++, o [Embedded HAL](https://github.com/rust-embedded/embedded-hal) en el caso de Rust. Estas librerías permiten abstraer mucho de los detalles específicos de cada microcontrolador, permitiendo utilizar el mismo conjunto de funciones y herramientas para programar cualquier sistema embebido para los que tengan soporte.
 
 ## 📚 Recursos útiles
+
+Esta es una lista de recursos curada para aprender C, C++ y Rust, respectivamente. Hasta ahora hay pocos recursos en español o específicos a la programación embebida (salvo por Rust).
+
 ### ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+
 C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengua_franca) de la programación: es un lenguaje pequeño, autocontenido y que provee poca abstracción a cómo funciona un computador. Por esta razón, es el lenguaje más utilizado en programación embebida, con una larga historia desde 1972 y siendo soportado por prácticamente todos los microcontroladores en existencia.
 
 * [C in 100 Seconds](https://www.youtube.com/watch?v=U3aXWizDbQ4) (🇺🇸): Una introducción de alto nivel en 100 segundos al lenguaje.
