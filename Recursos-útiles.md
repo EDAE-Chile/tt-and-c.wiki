@@ -35,10 +35,20 @@ C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengu
 * [Intro a C](https://github.com/DCCentral-de-Apuntes/intro-C) (🇨🇱): Un taller amigable de C creado para los cursos del Departamento de Ciencia de la Computación de la Escuela.
 
 ### ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+C++ es prácticamente una extensión de C, incorporando mucha funcionalidad adicional que no está en C, como clases, objetos, excepciones, entre otras cosas. Esto lo hace más conveniente para implementar cierta clase de programas complejos, con el costo de agregar complejidad en el lenguaje en sí mismo, y estar soportado por un número más pequeño de controladores. Existen muchos frameworks que utilizan C++ para la programación embebida, como [Arduino](https://www.arduino.cc/).
 
 * [C++ Beginner's Guide](https://hackingcpp.com/cpp/beginners_guide.html) (🇺🇸): Una guía completa de C++ que asume solo conocimiento básico de programación. No incluye programación embebida, pero es una buena introducción general al lenguaje.
 * [Learn C++ in Y minutes](https://learnxinyminutes.com/docs/c++/) (🇺🇸): Una resumen rápido de conceptos de C++, especialmente para personas que ya tienen experiencia programando en C u otro lenguaje de bajo nivel. Es una buena referencia para revisar cosas rápidamente.
 * [A Transition Guide: Python to C++](https://personal.denison.edu/~krone/cs173/files/PythontoC++.pdf) (🇺🇸): Una guía sobre la cómo pasar de programar en Python a programar en C++. Es útil para evitar problemas comunes que se tienen al pasar un lenguaje de alto nivel a un lenguaje de bajo nivel y entender _por qué_ los lenguajes de bajo nivel son importantes (Python en sí mismo está escrito en C++).
-* 
 
 ### ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+
+[Rust 🦀](https://www.rust-lang.org/es/) es un lenguaje moderno para programación de sistemas, diseñado con un fuerte enfoque en la escritura de código seguro, eficiente y mantenible. Fue creado principalmente para reemplazar lenguajes como C, incorporando funcionalidad que evita la clase más frecuente de errores en lenguajes como C, los errores de seguridad de memoria (como el que causó la explosión del Ariane 5), al mismo tiempo que incorpora funcionalidad de "alto nivel" que hace más cómodo programar.
+
+Si bien Rust requiere considerable aprendizaje inicial, tiene un ecosistema y comunidad extremadamente amigable, parte de la razón por la que ha ganado el primer lugar como el [lenguaje de programación más amado entre programadores](https://insights.stackoverflow.com/survey/2021#most-loved-dreaded-and-wanted-language-love-dread) 6 años seguidos. 
+
+* [The Rust Programming Language](https://doc.rust-lang.org/book/#the-rust-programming-language) (🇺🇸): El libro de facto para aprender Rust, creado por la comunidad y actualizado continuamente con funcionalidad de las nuevas versiones del lenguaje.
+* [Rustlings](https://github.com/rust-lang/rustlings/) (🇺🇸): Una colección de pequeños ejercicios guiados para aprender a usar Rust.
+* [A half-hour to learn Rust] (🇺🇸): Un artículo que explica los principales conceptos detrás de Rust a partir de pequeños pedazos de código, con tal de aprender a leer Rust rápidamente.
+* [The Discovery Book](https://docs.rust-embedded.org/discovery/microbit/) (🇺🇸): Un libro que introduce la programación de sistemas embebidos para personas que ya saben algo de Rust, sin asumir conocimiento sobre electrónica.
+* [The Embedded Rust Book](https://docs.rust-embedded.org/book/) (🇺🇸): Una libro comprehensiva sobre programación de sistemas embebidos usando Rust, dirigida a personas con algo de experiencia en sistemas embebidos y Rust.
