@@ -1,5 +1,5 @@
 # 👩‍💻 Programación embebida
-La programación embebida es una sub-disciplina de la programación que se enfoca en un tipo específico de computadores, los sistemas embebidos:
+Para poder crear sistemas de telemetría, rastreo o telecomunicaciones de cohetes 🚀, primero se requiere conocimiento de programación embebida. La programación embebida es una sub-disciplina de la programación que se enfoca en un tipo específico de computadores, los sistemas embebidos:
 
 > Un **sistema embebido** es un computador de propósito especial, diseñado para cumplir una o más funciones específicas, generalmente bajo fuertes restricciones sobre los recursos disponibles y cómo estos se programan.
 
