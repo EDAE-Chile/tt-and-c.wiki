@@ -1,0 +1,44 @@
+# 👩‍💻 Programación embebida
+La programación embebida es una sub-disciplina de la programación que se enfoca en un tipo específico de computadores, los sistemas embebidos:
+
+> Un **sistema embebido** es un computador de propósito especial, diseñado para cumplir una o más funciones específicas, generalmente bajo fuertes restricciones sobre los recursos disponibles y cómo estos se programan.
+
+Cursos como Introducción a la Programación o Programación Avanzada tienen un enfoque en computación de uso general, creando programas que corren sobre computadores modernos con mucha memoria y capacidad de procesamiento. Esto significa que en la práctica podemos no preocuparnos de muchos detalles de "bajo nivel" sobre como exactamente el computador está ejecutando nuestro programa, mientras el programa se ejecute.
+
+Los sistemas embebidos suelen ser computadores **mucho más modestos**, generalmente estando basados en microcontroladores, pequeños circuitos integrados que incluyen un procesador (usualmente uno o dos núcleos muy lentos), memoria (usualmente menos de 1 MB) y pines de entrada y de salida programables.
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/4694408/171780217-ca1fdf2e-1d65-4e00-a56c-b24164b53079.png" alt="Un Raspberry Pi Pico, un microcontrolador muy popular" />
+</p>
+
+> El [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/), un microcontrolador moderno que tiene dos núcleos de muy bajo consumo de energía, 264 kB de RAM y 16 MB de memoria interna.
+
+La gran ventaja de usar sistemas embebidos es que tienen un consumo de batería mucho menor (usualmente uno o dos órdenes de magnitud menos corriente) y permiten tener un control fino de todos los aspectos del computador. Esto hace esta clase de dispositivos el estándar en la industria aeroespacial y más generalmente la electrónica.
+
+Sin embargo, programar esta clase de computadores requiere ser extremadamente cuidadosos con los recursos que se tienen, por lo que general se opta por trabajar con lenguajes de bajo nivel como C o C++, que permiten manejar la memoria del microcontrolador de forma manual. Alrededor de estos lenguajes se han desarrollado herramientas para facilitar el desarrollo en este tipo de dispositivos, como [PlatformIO](https://platformio.org/) o su hermano más popular, [Arduino](https://www.arduino.cc/).
+
+Estos lenguajes son poderosos, pero también son complejos de leer y escribir, y hacen extremadamente fácil cometer errores sutiles que no son detectados hasta después de un lanzamiento:
+
+![La explosión del Ariane 5](https://hackaday.com/wp-content/uploads/2016/06/explosion_of_first_ariane_5_flight_june_4_1996_blog_featured.jpg)
+> La [explosión](https://hackaday.com/2016/06/30/fail-of-the-week-in-1996-the-7-billion-dollar-overflow/) del cohete [Ariane 5](https://es.wikipedia.org/wiki/Ariane_5) de NASA ocurrió debido a un sutil bug denominado _integer overflow_ que aparece al almacenar números enteros en bloques demasiado pequeños de memoria, lo que enfatiza la importancia de considerar aspectos de bajo nivel del código escrito en este tipo de contextos.
+
+Existe una nueva generación de lenguajes de programación para sistemas embebidos, que incluyen funcionalidad como el manejo seguro de memoria y funcionalidad moderna como librerías, haciéndolos más seguros y fáciles de usar, como [Rust](https://www.rust-lang.org/). Sin embargo, esta clase de lenguajes todavía no han alcanzado masa crítica en la industria aeroespacial, dada la cantidad de código antiguo en existencia y la poca madurez de estos lenguajes.
+
+## 📚 Recursos útiles
+### ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengua_franca) de la programación: es un lenguaje pequeño, autocontenido y que provee poca abstracción a cómo funciona un computador. Por esta razón, es el lenguaje más utilizado en programación embebida, con una larga historia desde 1972 y siendo soportado por prácticamente todos los microcontroladores en existencia.
+
+* [Modern C](https://hal.inria.fr/hal-02383654/document) (🇺🇸): Un libro introductorio al lenguaje C, con especial énfasis a buenas prácticas modernas. Es un libro bastante popular y amigable, que te enseña a evitar bugs comunes.
+* [The C Programming Language](https://math.ecnu.edu.cn/~jypan/Teaching/ParaComp/books/The%20C%20Programming%20Language%202nd.pdf) (🇺🇸): El libro clásico sobre C, escrito en 1978 y luego actualizado en 1988. Es considerado una de las referencias más importantes sobre el lenguaje (siendo apodado "K&R" por las iniciales de sus autores), a pesar de que no incluye los significativos cambios al lenguaje desde entonces. Solo es recomendable como una referencia más avanzada.
+* [Learn C](https://www.learn-c.org/) (🇺🇸): Una introducción rápida y amigable al lenguaje, basada en ejercicios online que muestran prácticas modernas.
+* [Awesome C](https://github.com/oz123/awesome-c) (🇺🇸): Una lista curada de recursos, librerías y cosas útiles para C.
+* [Intro a C](https://github.com/DCCentral-de-Apuntes/intro-C) (🇨🇱): Un taller amigable de C creado para los cursos del Departamento de Ciencia de la Computación de la Escuela.
+
+### ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+* [C++ Beginner's Guide](https://hackingcpp.com/cpp/beginners_guide.html) (🇺🇸): Una guía completa de C++ que asume solo conocimiento básico de programación. No incluye programación embebida, pero es una buena introducción general al lenguaje.
+* [Learn C++ in Y minutes](https://learnxinyminutes.com/docs/c++/) (🇺🇸): Una resumen rápido de conceptos de C++, especialmente para personas que ya tienen experiencia programando en C u otro lenguaje de bajo nivel. Es una buena referencia para revisar cosas rápidamente.
+* [A Transition Guide: Python to C++](https://personal.denison.edu/~krone/cs173/files/PythontoC++.pdf) (🇺🇸): Una guía sobre la cómo pasar de programar en Python a programar en C++. Es útil para evitar problemas comunes que se tienen al pasar un lenguaje de alto nivel a un lenguaje de bajo nivel y entender _por qué_ los lenguajes de bajo nivel son importantes (Python en sí mismo está escrito en C++).
+* 
+
+### ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
