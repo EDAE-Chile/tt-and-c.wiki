@@ -57,6 +57,7 @@ El [código actual](https://github.com/EDAE-Chile/control) del subsistema de Tel
 
 Si bien Rust requiere considerable aprendizaje inicial, tiene un ecosistema y comunidad extremadamente amigables, parte de la razón por la que ha ganado el primer lugar como el [lenguaje de programación más amado entre programadores](https://insights.stackoverflow.com/survey/2021#most-loved-dreaded-and-wanted-language-love-dread) 6 años seguidos. 
 
+* [Rust in 100 Seconds](https://www.youtube.com/watch?v=5C_HPTJg5ek) (🇺🇸): Una introducción en 100 segundos sobre qué es Rust y cuáles son sus ventajas.
 * [The Rust Programming Language](https://doc.rust-lang.org/book/#the-rust-programming-language) (🇺🇸): El libro de facto para aprender Rust, creado por la comunidad y actualizado continuamente con funcionalidad de las nuevas versiones del lenguaje.
 * [Rustlings](https://github.com/rust-lang/rustlings/) (🇺🇸): Una colección de pequeños ejercicios guiados para aprender a usar Rust.
 * [A half-hour to learn Rust] (🇺🇸): Un artículo que explica los principales conceptos detrás de Rust a partir de pequeños pedazos de código, con tal de aprender a leer Rust rápidamente.
