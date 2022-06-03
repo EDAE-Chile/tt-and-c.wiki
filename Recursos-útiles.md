@@ -49,6 +49,7 @@ El [código actual](https://github.com/EDAE-Chile/control) del subsistema de Tel
 * [C++ Beginner's Guide](https://hackingcpp.com/cpp/beginners_guide.html) (🇺🇸): Una guía completa de C++ que asume solo conocimiento básico de programación. No incluye programación embebida, pero es una buena introducción general al lenguaje.
 * [Learn C++ in Y minutes](https://learnxinyminutes.com/docs/c++/) (🇺🇸): Una resumen rápido de conceptos de C++, especialmente para personas que ya tienen experiencia programando en C u otro lenguaje de bajo nivel. Es una buena referencia para revisar cosas rápidamente.
 * [A Transition Guide: Python to C++](https://personal.denison.edu/~krone/cs173/files/PythontoC++.pdf) (🇺🇸): Una guía sobre la cómo pasar de programar en Python a programar en C++. Es útil para evitar problemas comunes que se tienen al pasar un lenguaje de alto nivel a un lenguaje de bajo nivel y entender _por qué_ los lenguajes de bajo nivel son importantes (Python en sí mismo está escrito en C++).
+* [C++ Programming Course](https://www.youtube.com/watch?v=8jLOx1hD3_o&t=20s) (🇺🇸): Un video todo en uno de YouTube que enseña C++ desde principante a avanzado en 31 horas. En la práctica es improbable que utilicemos cosas de más allá del capítulo 12.
 
 ### ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 
