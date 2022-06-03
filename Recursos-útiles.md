@@ -24,6 +24,10 @@ Estos lenguajes son poderosos, pero también son complejos de leer y escribir, y
 
 Existe una nueva generación de lenguajes de programación para sistemas embebidos, que incluyen funcionalidad como el manejo seguro de memoria y funcionalidad moderna como librerías, haciéndolos más seguros y fáciles de usar, como [Rust](https://www.rust-lang.org/). Sin embargo, esta clase de lenguajes todavía no han alcanzado masa crítica en la industria aeroespacial, dada la cantidad de código antiguo en existencia y la poca madurez de estos lenguajes.
 
+Por lo general, aprender cualquiera de estos lenguajes (C, C++, Rust, etc) no basta por sí solo para programar sistemas embebidos, sino que también se requiere conocimiento sobre el microcontrolador y las librerías disponibles para interactuar con este. Lo mismo aplica al resto de sensores, actuadores o componentes en un cohete.
+
+Las librerías como [Arduino](https://www.arduino.cc/) en el caso de C++, o [Embedded HAL](https://github.com/rust-embedded/embedded-hal) en el caso de Rust, permiten abstraer mucho de los detalles específicos de cada microcontrolador, permitiendo utilizar el mismo conjunto de funciones y herramientas para programar cualquier sistema embebido para los que tengan soporte.
+
 ## 📚 Recursos útiles
 ### ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengua_franca) de la programación: es un lenguaje pequeño, autocontenido y que provee poca abstracción a cómo funciona un computador. Por esta razón, es el lenguaje más utilizado en programación embebida, con una larga historia desde 1972 y siendo soportado por prácticamente todos los microcontroladores en existencia.
@@ -36,6 +40,8 @@ C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengu
 
 ### ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 C++ es prácticamente una extensión de C, incorporando mucha funcionalidad adicional que no está en C, como clases, objetos, excepciones, entre otras cosas. Esto lo hace más conveniente para implementar cierta clase de programas complejos, con el costo de agregar complejidad en el lenguaje en sí mismo, y estar soportado por un número más pequeño de controladores. Existen muchos frameworks que utilizan C++ para la programación embebida, como [Arduino](https://www.arduino.cc/).
+
+El [código actual](https://github.com/EDAE-Chile/control) del subsistema de Telemetría, Rastreo y Control (TT&T) del cohete está escrito en C++, usando [PlatformIO](https://platformio.org/) como entorno de desarrollo y Arduino como librería para facilitar la programación de circuitos.
 
 * [C++ Beginner's Guide](https://hackingcpp.com/cpp/beginners_guide.html) (🇺🇸): Una guía completa de C++ que asume solo conocimiento básico de programación. No incluye programación embebida, pero es una buena introducción general al lenguaje.
 * [Learn C++ in Y minutes](https://learnxinyminutes.com/docs/c++/) (🇺🇸): Una resumen rápido de conceptos de C++, especialmente para personas que ya tienen experiencia programando en C u otro lenguaje de bajo nivel. Es una buena referencia para revisar cosas rápidamente.
