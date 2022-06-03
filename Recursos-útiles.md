@@ -68,4 +68,4 @@ Si bien Rust requiere considerable aprendizaje inicial, tiene un ecosistema y co
 * [Rustlings](https://github.com/rust-lang/rustlings/) (🇺🇸): Una colección de pequeños ejercicios guiados para aprender a usar Rust.
 * [A half-hour to learn Rust](https://fasterthanli.me/articles/a-half-hour-to-learn-rust) (🇺🇸): Un artículo que explica los principales conceptos detrás de Rust a partir de pequeños pedazos de código, con tal de aprender a leer Rust rápidamente.
 * [The Discovery Book](https://docs.rust-embedded.org/discovery/microbit/) (🇺🇸): Un libro que introduce la programación de sistemas embebidos para personas que ya saben algo de Rust, sin asumir conocimiento sobre electrónica.
-* [The Embedded Rust Book](https://docs.rust-embedded.org/book/) (🇺🇸): Una libro comprehensiva sobre programación de sistemas embebidos usando Rust, dirigida a personas con algo de experiencia en sistemas embebidos y Rust.
+* [The Embedded Rust Book](https://docs.rust-embedded.org/book/) (🇺🇸): Un libro comprehensiva sobre programación de sistemas embebidos usando Rust, dirigida a personas con algo de experiencia en sistemas embebidos y Rust.
