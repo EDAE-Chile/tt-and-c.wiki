@@ -5,7 +5,7 @@ Para poder crear sistemas de telemetría, rastreo o telecomunicaciones de cohete
 
 Cursos como Introducción a la Programación o Programación Avanzada tienen un enfoque en computación de uso general, creando programas que corren sobre computadores modernos con mucha memoria y capacidad de procesamiento. Esto significa que en la práctica podemos no preocuparnos de muchos detalles de "bajo nivel" sobre como exactamente el computador está ejecutando nuestro programa, mientras el programa se ejecute.
 
-Los sistemas embebidos suelen ser computadores **mucho más modestos**, generalmente estando basados en microcontroladores, pequeños circuitos integrados que incluyen un procesador (usualmente uno o dos núcleos muy lentos), memoria (usualmente menos de 1 MB) y pines de entrada y de salida programables.
+Los sistemas embebidos suelen ser computadores **mucho más modestos**, generalmente estando basados en microcontroladores: pequeños circuitos integrados que incluyen un procesador (usualmente uno o dos núcleos muy lentos), memoria (usualmente menos de 1 MB) y pines de entrada y de salida programables.
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/4694408/171780217-ca1fdf2e-1d65-4e00-a56c-b24164b53079.png" alt="Un Raspberry Pi Pico, un microcontrolador muy popular" />
