@@ -22,7 +22,7 @@ Estos lenguajes son poderosos, pero también son complejos de leer y escribir, y
 ![La explosión del Ariane 5](https://hackaday.com/wp-content/uploads/2016/06/explosion_of_first_ariane_5_flight_june_4_1996_blog_featured.jpg)
 > La [explosión](https://hackaday.com/2016/06/30/fail-of-the-week-in-1996-the-7-billion-dollar-overflow/) del cohete [Ariane 5](https://es.wikipedia.org/wiki/Ariane_5) de NASA ocurrió debido a un sutil bug denominado _integer overflow_ que aparece al almacenar números enteros en bloques demasiado pequeños de memoria, lo que enfatiza la importancia de considerar aspectos de bajo nivel del código escrito en este tipo de contextos.
 
-Existe una nueva generación de lenguajes de programación para sistemas embebidos, que enfatizan en el manejo seguro de memoria e incluyen funcionalidad moderna como librerías, haciéndolos significativamente más fáciles de usar, como [Rust 🦀](https://www.rust-lang.org/). Sin embargo, esta clase de lenguajes todavía no han alcanzado masa crítica en la industria aeroespacial, dada la cantidad de código antiguo en existencia y la poca madurez de estos lenguajes.
+Existe una nueva generación de lenguajes de programación para sistemas embebidos, que enfatizan en el manejo seguro de memoria e incluyen funcionalidad moderna como librerías, haciéndolos significativamente más fáciles de usar, como [Rust 🦀](https://www.rust-lang.org/es/). Sin embargo, esta clase de lenguajes todavía no han alcanzado masa crítica en la industria aeroespacial, dada la cantidad de código antiguo en existencia y la poca madurez de estos lenguajes.
 
 Por lo general, aprender cualquiera de estos lenguajes (C, C++, Rust, etc.) no basta por sí solo para programar sistemas embebidos, sino que también se requiere conocimiento sobre el microcontrolador y las librerías disponibles para interactuar con este. Lo mismo aplica al resto de sensores, actuadores o componentes en un cohete.
 
@@ -36,6 +36,8 @@ C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengu
 * [The C Programming Language](https://math.ecnu.edu.cn/~jypan/Teaching/ParaComp/books/The%20C%20Programming%20Language%202nd.pdf) (🇺🇸): El libro clásico sobre C, escrito en 1978 y luego actualizado en 1988. Es considerado una de las referencias más importantes sobre el lenguaje (siendo apodado "K&R" por las iniciales de sus autores), a pesar de que no incluye los significativos cambios al lenguaje desde entonces. Solo es recomendable como una referencia más avanzada.
 * [Learn C](https://www.learn-c.org/) (🇺🇸): Una introducción rápida y amigable al lenguaje, basada en ejercicios online que muestran prácticas modernas.
 * [Awesome C](https://github.com/oz123/awesome-c) (🇺🇸): Una lista curada de recursos, librerías y cosas útiles para C.
+* [CS50 Lecture 1](https://www.youtube.com/watch?v=URrzmoIyqLw) (🇺🇸): Una clase de [CS50](https://cs50.harvard.edu/x/2022/), el curso introductorio de ciencias de la computación de Harvard, que introduce la programación en C.
+* [CS50 Lecture 2](https://youtu.be/v_luodP_mfE) (🇺🇸): La clase siguiente del mismo curso, que introduce funcionalidad más avanzada en C, incluyendo el manejo de memoria y el uso de herramientas para compilar código como `clang`. 
 * [Intro a C](https://github.com/DCCentral-de-Apuntes/intro-C) (🇨🇱): Un taller amigable de C creado para los cursos del Departamento de Ciencia de la Computación de la Escuela.
 
 ### ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
