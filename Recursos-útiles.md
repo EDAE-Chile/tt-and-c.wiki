@@ -32,6 +32,7 @@ Por esta razón es que se han creado librerías como [Arduino](https://www.ardui
 ### ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 C es para todo propósito la [lengua franca](https://es.wikipedia.org/wiki/Lengua_franca) de la programación: es un lenguaje pequeño, autocontenido y que provee poca abstracción a cómo funciona un computador. Por esta razón, es el lenguaje más utilizado en programación embebida, con una larga historia desde 1972 y siendo soportado por prácticamente todos los microcontroladores en existencia.
 
+* [C in 100 Seconds](https://www.youtube.com/watch?v=U3aXWizDbQ4) (🇺🇸): Una introducción de alto nivel en 100 segundos al lenguaje.
 * [Modern C](https://hal.inria.fr/hal-02383654/document) (🇺🇸): Un libro introductorio al lenguaje C, con especial énfasis a buenas prácticas modernas. Es un libro bastante popular y amigable, que te enseña a evitar bugs comunes.
 * [The C Programming Language](https://math.ecnu.edu.cn/~jypan/Teaching/ParaComp/books/The%20C%20Programming%20Language%202nd.pdf) (🇺🇸): El libro clásico sobre C, escrito en 1978 y luego actualizado en 1988. Es considerado una de las referencias más importantes sobre el lenguaje (siendo apodado "K&R" por las iniciales de sus autores), a pesar de que no incluye los significativos cambios al lenguaje desde entonces. Solo es recomendable como una referencia más avanzada.
 * [Learn C](https://www.learn-c.org/) (🇺🇸): Una introducción rápida y amigable al lenguaje, basada en ejercicios online que muestran prácticas modernas.
@@ -46,6 +47,7 @@ C++ es prácticamente una extensión de C, incorporando mucha funcionalidad adic
 
 El [código actual](https://github.com/EDAE-Chile/control) del subsistema de Telemetría, Rastreo y Control (TT&T) del cohete está escrito en C++, usando [PlatformIO](https://platformio.org/) como entorno de desarrollo y Arduino como librería para facilitar la programación de circuitos.
 
+* [C++ in 100 Seconds](https://www.youtube.com/watch?v=MNeX4EGtR5Y) (🇺🇸): Una introducción de alto nivel en 100 segundos a C++.
 * [C++ Beginner's Guide](https://hackingcpp.com/cpp/beginners_guide.html) (🇺🇸): Una guía completa de C++ que asume solo conocimiento básico de programación. No incluye programación embebida, pero es una buena introducción general al lenguaje.
 * [Learn C++ in Y minutes](https://learnxinyminutes.com/docs/c++/) (🇺🇸): Una resumen rápido de conceptos de C++, especialmente para personas que ya tienen experiencia programando en C u otro lenguaje de bajo nivel. Es una buena referencia para revisar cosas rápidamente.
 * [A Transition Guide: Python to C++](https://personal.denison.edu/~krone/cs173/files/PythontoC++.pdf) (🇺🇸): Una guía sobre la cómo pasar de programar en Python a programar en C++. Es útil para evitar problemas comunes que se tienen al pasar un lenguaje de alto nivel a un lenguaje de bajo nivel y entender _por qué_ los lenguajes de bajo nivel son importantes (Python en sí mismo está escrito en C++).
