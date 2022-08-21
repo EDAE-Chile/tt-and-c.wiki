@@ -1,3 +1,11 @@
+A grandes rasgos, el equipo de sensores está a cargo de:
+
+* Definir los sensores que serán utilizados en el cohete
+* Integrar estos sensores al computador de vuelo 
+* Probar los sensores en distintas situaciones para asegurar que estos funcionen correctamente durante el vuelo
+
+El equipo de sensores debe trabajar cercanamente con el equipo de integración y rastreo para asegurar que los datos de los sensores se puedan usar para formar una imagen completa de la posición, orientación y estado del cohete en todo momento. Eventualmente, es posible que ambos equipos se fusionen.
+
 Generalmente hablando, los sensores mínimos que necesitamos son una IMU (para determinar orientación), un barómetro (para determinar altura) y un sensor de posición (ej. GPS). Es posible agregar sensores de efecto Hall (magnetómetros) para verificar integridad estructural y sensores de temperatura para medir el estado interno del motor, cohete y placa.
 
 Mi primera fuente para esta lista de opciones es [r/rocketry](https://www.reddit.com/r/rocketry/), combinado con posts varios de internet y las specs de fabricantes. Una consideración a tener en cuenta es que por la pandemia hubo un shortage enorme de semiconductores y muchos de los sensores comunes dejaron de ser producidos, por lo que todavía es muy difícil encontrar algunos de ellos, e incluso al encontrarlos a veces el tiempo de espera (lead time) es de casi un año.
