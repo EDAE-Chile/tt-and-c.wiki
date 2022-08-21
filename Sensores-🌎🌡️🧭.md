@@ -1,9 +1,9 @@
 A grandes rasgos, el equipo de sensores está a cargo de:
 
-* Establecer los requerimientos técnicos para los sensores del cohete, incluyendo especificaciones para los márgenes de error y tolerancia a distintas condiciones de velocidad, aceleración, temperatura, etc.
-* Definir, en base a los requerimientos, los sensores que serán utilizados en el cohete
-* Asegurar la conectividad de estos sensores al computador de vuelo, e integrarlos con el objetivo de entregar datos "raw" al equipo de integración y rastreo
-* Probar los sensores en distintas situaciones para asegurar que estos funcionen correctamente durante el vuelo
+* ✅ Establecer los requerimientos técnicos para los sensores del cohete, incluyendo especificaciones para los márgenes de error y tolerancia a distintas condiciones de velocidad, aceleración, temperatura, etc.
+* 📋 Definir, en base a los requerimientos, los sensores que serán utilizados en el cohete
+* 🔌 Asegurar la conectividad de estos sensores al computador de vuelo, e integrarlos con el objetivo de entregar datos "raw" al equipo de integración y rastreo
+* 🔥 Probar los sensores en distintas situaciones para asegurar que estos funcionen correctamente durante el vuelo
 
 El equipo de sensores debe trabajar cercanamente con el equipo de integración y rastreo para asegurar que los datos de los sensores se puedan usar para formar una imagen completa de la posición, orientación y estado del cohete en todo momento. Eventualmente, es posible que ambos equipos se fusionen.
 
