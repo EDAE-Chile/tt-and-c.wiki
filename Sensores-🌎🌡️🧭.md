@@ -30,6 +30,6 @@ Si usamos el barómetro solo para determinar el lanzamiento del paracaídas, pue
 ## 🌎 Posición
 En general se habla de sensores GPS, pero la mayoría de los sensores de posición modernos combinan más de un sistema de posicionamiento, como GNSS, GLONASS, Galileo y BeiDou.
 
-Una consideración importante es que no necesitamos un sensor de posición sin bloqueo COCOM (https://en.wikipedia.org/wiki/Coordinating_Committee_for_Multilateral_Export_Controls), dado que nuestras velocidades probablemente nunca excedan los 1,900 km/h y no estamos construyendo un misil balístico intercontinental (la última vez que revisé).
+Una consideración importante es que no necesitamos un sensor de posición sin bloqueo [COCOM](https://en.wikipedia.org/wiki/Coordinating_Committee_for_Multilateral_Export_Controls), dado que nuestras velocidades probablemente nunca excedan los 1,900 km/h y no estamos construyendo un misil balístico intercontinental (la última vez que revisé).
 
 Ya tenemos un uBlox Neo 7M, pero no hemos probado su frecuencia de actualización o lag cuando se está en movimiento. En todo caso, la velocidad horizontal del cohete probablemente no cause un problema, además de que la ubicación solo es crítica una vez que el cohete ya aterrizó (o se cayó) en algún lado, por lo que un poco de lag no es un problema.
