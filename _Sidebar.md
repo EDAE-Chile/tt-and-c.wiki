@@ -1,3 +1,4 @@
+# Bienvenido a la wiki de TT&T 👋
 - [**Inicio** 🏠](https://github.com/EDAE-Chile/tt-and-c/wiki)
 - [**Recursos útiles** 📚](https://github.com/EDAE-Chile/tt-and-c/wiki/Recursos-%C3%BAtiles)
 
