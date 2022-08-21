@@ -27,6 +27,4 @@ Actualmente, tenemos dos tarjetas [Sparkfun Pro RF](https://www.sparkfun.com/pro
 
 Si bien ya se creó un protocolo básico para poder operar estas radios, el protocolo nunca fue probado para determinar su estabilidad a distintas distancias, y asumía que ibamos a usar el Pro RF en el cohete como principal microcontrolador, mientras que ahora dependemos de un Raspberry Pi Pico.
 
-El protocolo actual se encuentra en el código de este mismo repositorio. Ahí se puede encontrar código de ejemplo en C++ para el cohete y la estación base, al igual que una librería para operar con el formato de serialización basado en Protocol Buffers:
-
-https://github.com/EDAE-Chile/tt-and-c/blob/b43b9252fa9dd7dddb28391990a9eb8046dd73d9/libraries/packets/src/packets.proto#L1-L59
+El protocolo actual se encuentra en el código de este mismo repositorio. Ahí se puede encontrar código de ejemplo en C++ para el cohete y la estación base, al igual que una [librería](https://github.com/EDAE-Chile/tt-and-c/blob/main/libraries/packets/src/packets.proto#L1) para operar con el formato de serialización basado en [Protocol Buffers](https://developers.google.com/protocol-buffers/).
