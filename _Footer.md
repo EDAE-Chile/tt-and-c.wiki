@@ -1,1 +1,1 @@
-Wiki de TT&T
+Wiki de TT&T | 🏠 Inicio | 📚 Recursos útiles | Sensores 🌡️ | Integración y rastreo 🌐 | Comunicaciones 📡 | Control 🚦
