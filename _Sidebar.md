@@ -3,3 +3,6 @@
 - [Integración y Rastreo 🌐📌](https://github.com/EDAE-Chile/tt-and-c/wiki/Integraci%C3%B3n-y-Rastreo-%F0%9F%8C%90%F0%9F%93%8C)
 - Control
 - [Comunicaciones 📡🛰️](https://github.com/EDAE-Chile/tt-and-c/wiki/Comunicaciones-%F0%9F%93%A1%F0%9F%9B%B0%EF%B8%8F)
+
+# Misceláneo
+- [Recursos útiles](https://github.com/EDAE-Chile/tt-and-c/wiki/Recursos-%C3%BAtiles)
